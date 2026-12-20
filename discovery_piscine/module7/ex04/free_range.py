@@ -7,6 +7,8 @@ else:
     start = int(sys.argv[1])
     end = int(sys.argv[2])
 
-    numbers = list(range(start, end + 1))
-
-    print(numbers)
+    if start < end:
+        numbers = list(range(start, end + 1))
+        print(numbers)
+    else:
+        print("none")
